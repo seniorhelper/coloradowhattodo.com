@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://coloradowhattodo.com/</loc><lastmod>2026-10-10</lastmod><priority>1.0</priority></url>
+  <url><loc>https://coloradowhattodo.com/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
   <url><loc>https://coloradowhattodo.com/about/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/colorado-hot-springs/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/colorado-regions/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
@@ -8,19 +8,21 @@
   <url><loc>https://coloradowhattodo.com/contact/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/editorial-standards/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/fall-things-to-do-in-colorado/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://coloradowhattodo.com/free-things-to-do-in-colorado/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://coloradowhattodo.com/fun-things-to-do-in-colorado/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://coloradowhattodo.com/free-things-to-do-in-colorado/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://coloradowhattodo.com/fun-things-to-do-in-colorado/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/privacy/</loc><lastmod>2026-10-10</lastmod><priority>0.3</priority></url>
   <url><loc>https://coloradowhattodo.com/terms/</loc><lastmod>2026-10-10</lastmod><priority>0.3</priority></url>
-  <url><loc>https://coloradowhattodo.com/things-to-do-colorado-high-country/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://coloradowhattodo.com/things-to-do-colorado-high-country/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/things-to-do-front-range/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://coloradowhattodo.com/things-to-do-in-colorado-with-kids/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://coloradowhattodo.com/things-to-do-in-colorado-with-kids/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/things-to-do-northern-colorado-mountains/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/things-to-do-southern-colorado/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/things-to-do-southwest-colorado/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/things-to-do-western-slope/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://coloradowhattodo.com/weekend-getaways-from-denver/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://coloradowhattodo.com/winter-things-to-do-in-colorado/</loc><lastmod>2026-10-10</lastmod><priority>0.8</priority></url>
-  <url><loc>https://coloradowhattodo.com/colorado-ski-season-2026-27/</loc><lastmod>2026-11-06</lastmod><priority>0.7</priority></url>
-  <url><loc>https://coloradowhattodo.com/sitemap.html</loc><lastmod>2026-10-10</lastmod><priority>0.3</priority></url>
+  <url><loc>https://coloradowhattodo.com/winter-things-to-do-in-colorado/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://coloradowhattodo.com/colorado-ski-season-2026-27/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://coloradowhattodo.com/site-map/</loc><lastmod>2026-12-14</lastmod><priority>0.3</priority></url>
+  <url><loc>https://coloradowhattodo.com/i-70-ski-traffic-tips/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://coloradowhattodo.com/altitude-tips-for-visitors/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
 </urlset>
